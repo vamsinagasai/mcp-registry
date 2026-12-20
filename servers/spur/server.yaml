@@ -1,0 +1,24 @@
+name: spur
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - whatsapp
+    - instagram
+    - messaging
+    - marketing
+    - crm
+    - remote
+about:
+  title: Spur
+  description: Run WhatsApp broadcasts, templates, segments, contacts and inbox conversations across WhatsApp, Instagram, Messenger, live chat and email in Spur
+  icon: https://www.google.com/s2/favicons?domain=spurnow.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.spurnow.com/mcp
+oauth:
+  - provider: spur
+    secret: spur.personal_access_token
+    env: SPUR_PERSONAL_ACCESS_TOKEN
